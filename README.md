@@ -94,10 +94,10 @@ status:     open to internships & junior roles
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=BorobhaiRion&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
 **I make sure I learn something today that I didn't know yesterday, and it's not always about coding.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:F7768E&height=110&section=footer" width="100%" alt="" />
+<img src="https://streak-stats.demolab.com/?user=BorobhaiRion&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BorobhaiRion&theme=tokyonight" width="100%" alt="GitHub activity graph for the last year" />
 
 </div>
