@@ -19,25 +19,11 @@
 ## 🕶️ `whoami`
 
 ```yaml
-name:       Md Foize Khan Rion (Borobhai Rion)
+name:       Md Foize Khan Rion 
 base:       Dhaka, Bangladesh
 studying:   BSc in Computer Science & Engineering, AIUB
-cgpa:       3.58 / 4.00
-graduating: March 2027 (expected)
-into:       web development, machine learning, Bangla NLP
 status:     open to internships & junior roles
 ```
-
-## 💼 Experience
-
-**Junior Software Engineer, Suvastu Properties Ltd.** · Sep 2026 - Dec 2026
-- Analysed and proposed an ERP module in a 3-person team
-- Documented the requirements for moving a physical Kanban board to software
-- Built a working prototype and presented the proposal
-
-**Lead Photojournalist (Volunteer), IEEE AIUB Student Branch** · Mar 2025 - Present
-- Lead 2 photojournalists and coordinate with a 30-person team
-- Covered 10-15 events, including SPAVE with 200-300 attendees
 
 ## 🛠️ The arsenal of my war
 
