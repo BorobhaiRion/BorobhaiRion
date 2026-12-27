@@ -64,7 +64,7 @@ status:     open to internships & junior roles
 ## 🔬 Research
 
 - **HumanAI-Bangla** (first author, manuscript): a dataset and benchmark of 26,044 records of human, AI-assisted and AI-generated Bangla social media text. A fine-tuned multilingual transformer reached an F1 of 0.96 or higher on AI-generated text.
-- [**Bangla E-Commerce Review Sentiment**](https://www.kaggle.com/code/borobhairion/nlp-task): a group project comparing preprocessing, text representations and classical classifiers on short Bangla reviews.
+- [**Bangla E-Commerce Review Sentiment**]: a group project comparing preprocessing, text representations and classical classifiers on short Bangla reviews.
 
 ## 📜 Certifications
 
